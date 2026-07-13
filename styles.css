@@ -34,6 +34,8 @@ body {
   color: #f7f2ea;
   overflow: hidden;
   isolation: isolate;
+  /* fallback while photo loads — never leave a blank void */
+  background: #1a1410;
 }
 
 .hero__media,
