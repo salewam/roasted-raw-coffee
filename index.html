@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roasted &amp; Raw — кофейня</title>
+  <meta name="description" content="Roasted & Raw — specialty-кофейня в центре города. Зёрна своей обжарки, авторские напитки, бронь стола." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Specialty coffee · Москва</p>
+      <h1 class="hero__title">Roasted &amp; Raw</h1>
+      <p class="hero__subtitle">Эспрессо от 180&nbsp;₽ · обжарка по вторникам · бронь стола онлайн</p>
+      <button type="button" class="btn btn--primary" data-scroll-to="booking">
+        Зарезервировать стол
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--offer" aria-labelledby="offer-title">
+      <h2 class="section__title" id="offer-title">Меню</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 class="card__title">Эспрессо · 180&nbsp;₽</h3>
+          <p class="card__text">
+            Двойной шот, смесь Бразилия/Колумбия. Помол под нашу группу.
+          </p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Капучино · 290&nbsp;₽</h3>
+          <p class="card__text">
+            200&nbsp;мл, молоко или овсяное. Пена плотная, без сиропа по умолчанию.
+          </p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Фильтр V60 · 320&nbsp;₽</h3>
+          <p class="card__text">
+            Эфиопия Yirgacheffe, 300&nbsp;мл. Обжарка этой недели — спроси бариста.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--reviews" aria-labelledby="reviews-title">
+      <div class="section__inner">
+        <h2 class="section__title" id="reviews-title">Слова гостей</h2>
+        <div class="reviews">
+          <blockquote class="review">
+            <p class="review__text">
+              «Лучший кофе в районе. Не прохожу мимо — всегда думаю, нельзя ли
+              ещё чашечку.»
+            </p>
+            <footer class="review__author">— Анна, постоянная гостья</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p class="review__text">
+              «Сидел здесь весь день с ноутбуком. Кофе не закончился, атмосфера
+              не испортилась.»
+            </p>
+            <footer class="review__author">— Максим, фрилансер</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p class="review__text">
+              «Впервые понял разницу между просто кофе и кофе с характером.
+              Спасибо.»
+            </p>
+            <footer class="review__author">— Сергей, путешественник</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--booking" id="booking" aria-labelledby="booking-title">
+      <div class="booking-copy">
+        <h2 class="section__title" id="booking-title">Забронировать стол</h2>
+        <p>
+          Напишите имя, контакт и когда придёте. Мы подтвердим бронь в течение
+          часа в рабочее время.
+        </p>
+        <p>
+          Телефон:
+          <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+        </p>
+      </div>
+
+      <form id="booking-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Ваше имя</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-invalid="false" />
+          <p id="name-err" class="field-error" role="alert" aria-live="polite" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-invalid="false" />
+          <p id="email-err" class="field-error" role="alert" aria-live="polite" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="date">Дата и время</label>
+          <input id="date" name="date" type="datetime-local" required aria-invalid="false" />
+          <p id="date-err" class="field-error" role="alert" aria-live="polite" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="guests">Количество гостей</label>
+          <input id="guests" name="guests" type="number" min="1" max="10" value="2" required aria-invalid="false" />
+          <p id="guests-err" class="field-error" role="alert" aria-live="polite" hidden></p>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--block">Зарезервировать</button>
+        <p id="form-message" class="form-message" role="alert" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__content">
+      <p>
+        © 2026 Roasted &amp; Raw Coffee ·
+        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+      </p>
+      <p>ул. Кофейная, 42 · Пн–Пт 08:00–22:00 · Сб–Вс 10:00–23:00</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

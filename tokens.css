@@ -1,0 +1,51 @@
+:root {
+  /* Roasted & Raw */
+  --ink: #2a2824;
+  --surface: #fbf9f4;
+  --paper: #edeadd;
+  --accent: #b47432;
+  --amber: #b47432; /* alias — styles use both */
+  --alert: #8c3a2a;
+  --navy: #1e2832;
+  --teal: #3d5a5b;
+  --muted: #6b6560;
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 16px;
+  --s4: 24px;
+  --s5: 32px;
+  --s6: 48px;
+  --s7: 72px;
+
+  --radius: 2px;
+  --focus-ring: 2px solid var(--accent);
+  --max: 1024px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
